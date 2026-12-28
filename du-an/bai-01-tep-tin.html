@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 1: Tệp tin &amp; thư mục — Nguyễn Văn Hưng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/print.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Chuyển đến nội dung chính</a>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../index.html"><span class="brand-mark">NH</span><span>Nguyễn Văn Hưng</span></a>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <div class="nav-group">
+        <nav class="nav" id="site-nav" data-nav aria-label="Điều hướng chính">
+          <ul>
+            <li><a href="../index.html">Giới thiệu</a></li>
+            <li><a href="index.html" aria-current="page">Dự án (6)</a></li>
+            <li><a href="../tong-ket.html">Tổng kết</a></li>
+            <li><a href="../lien-he.html">Liên hệ</a></li>
+          </ul>
+        </nav>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false">☾ Xanh đêm</button>
+        <button class="icon-btn" type="button" data-print>Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="page-head">
+      <div class="breadcrumb">
+        <a href="../index.html">Trang chủ</a><span>/</span>
+        <a href="index.html">Dự án</a><span>/</span>
+        <span>Bài 01</span>
+      </div>
+      <div style="display:flex;gap:0.45rem;flex-wrap:wrap;margin-bottom:0.65rem;">
+        <span class="idx">BÀI 01</span>
+        <span class="pill">Mục 1.4 · Bài tập 1</span>
+        <span class="pill pill-cobalt">Máy tính &amp; thiết bị ngoại vi</span>
+      </div>
+      <h1>Thao tác cơ bản với <span class="mark-bg">tệp tin &amp; thư mục</span></h1>
+      <p>Thực hành trọn vẹn 16 bước quản lý tệp và thư mục trên môi trường <strong>Arch Linux (KDE Plasma)</strong> sử dụng <strong>Dolphin</strong> và <strong>Trash</strong>.</p>
+
+      <div class="ctas" style="margin-top:1.15rem;">
+        <a class="btn btn-primary btn-sm" href="../assets/docs/26000194_bai01_thao-tac-tep-tin.pdf" target="_blank" rel="noopener">Mở file PDF đầy đủ (16 tr.) ↗</a>
+        <a class="btn btn-ghost btn-sm" href="#ban-day-du">Xuống mục đính kèm ↓</a>
+      </div>
+
+      <dl class="meta-grid">
+        <div class="meta-cell"><dt>Yêu cầu đề bài</dt><dd>Cấu trúc thư mục, quy tắc đặt tên tệp, ảnh chụp minh họa</dd></div>
+        <div class="meta-cell"><dt>Môi trường</dt><dd>Arch Linux · KDE Plasma (Dolphin / Trash)</dd></div>
+        <div class="meta-cell"><dt>Quy mô</dt><dd>12 bước nghiệp vụ / 16 ảnh minh chứng</dd></div>
+        <div class="meta-cell"><dt>Sản phẩm gốc</dt><dd>PDF 16 trang (đặt tên chuẩn)</dd></div>
+      </dl>
+
+      <nav class="jump-rail" aria-label="Chuyển thẳng giữa 6 bài">
+        <span class="jump-rail-label">Chọn nhanh:</span>
+        <a class="jump-chip" href="bai-01-tep-tin.html" aria-current="page">01</a>
+        <a class="jump-chip" href="bai-02-hoc-thuat.html">02</a>
+        <a class="jump-chip" href="bai-03-prompt.html">03</a>
+        <a class="jump-chip" href="bai-04-hop-tac.html">04</a>
+        <a class="jump-chip" href="bai-05-infographic.html">05</a>
+        <a class="jump-chip" href="bai-06-ai-trach-nhiem.html">06</a>
+      </nav>
+    </section>
+
+    <!-- § 1 Ý CHÍNH -->
+    <section class="block">
+      <p class="kicker">§ 01 / Ý chính &amp; Quy tắc</p>
+      <h2>Cấu trúc thư mục &amp; các thao tác cốt lõi</h2>
+      <div class="grid-2" style="margin-top:1rem;">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span class="terminal-dots"><span></span><span></span><span></span></span>
+            <span>dolphin — ~/Documents/ThucHanh_NguyenVanHung</span>
+          </div>
+          <pre><span class="c-dir">~/Documents/</span>
+└── <span class="c-dir">ThucHanh_NguyenVanHung/</span>
+    ├── <span class="c-ok">GhiChuQuanTrong.txt</span>   <span class="c-dim"># đổi tên từ GhiChu.txt</span>
+    └── <span class="c-dir">TaiLieu/</span>
+        ├── <span class="c-ok">GhiChuQuanTrong.txt</span>   <span class="c-dim"># Copy → Trash → Restore</span>
+        └── <span class="c-del">DiChuyen.txt</span>          <span class="c-dim"># Cut → Shift+Delete (xóa hẳn)</span></pre>
+        </div>
+
+        <div class="panel">
+          <h3>4 điểm quan trọng rút ra</h3>
+          <ul class="clean-list">
+            <li><strong>Quy tắc đặt tên:</strong> Không dấu, dễ hiểu, nhất quán (<code>ThucHanh_NguyenVanHung</code>, <code>GhiChuQuanTrong.txt</code>) để tránh lỗi khi làm việc trên Linux/Git.</li>
+            <li><strong>Copy &amp; Paste vs. Cut &amp; Paste:</strong> Sao chép giữ lại bản gốc ở thư mục cha; di chuyển chuyển hẳn sang <code>TaiLieu</code>.</li>
+            <li><strong>Xóa thường vs. Shift+Delete:</strong> Xóa thường đưa vào <code>Trash</code> (có thể khôi phục nguyên vị trí); <code>Shift+Delete</code> hiện cảnh báo <em>“cannot be undone”</em> và xóa vĩnh viễn.</li>
+            <li><strong>Ánh xạ đa nền tảng:</strong> Dùng Dolphin thay File Explorer và Trash thay Recycle Bin nhưng vẫn đáp ứng đủ yêu cầu thao tác.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- § 2 BẢNG TÓM TẮT 12 BƯỚC -->
+    <section class="block">
+      <p class="kicker">§ 02 / Tóm tắt quy trình</p>
+      <div class="table-wrap">
+        <table class="bp-table">
+          <thead>
+            <tr>
+              <th>Bước</th>
+              <th>Thao tác thực hiện</th>
+              <th>Kết quả kiểm chứng</th>
+              <th>Ảnh gốc</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1–4</td><td>Mở Dolphin → <code>Documents</code> → tạo <code>ThucHanh_NguyenVanHung</code></td><td>Thư mục gốc sẵn sàng (trống)</td><td>Ảnh 1–3/16</td></tr>
+            <tr><td>5–6</td><td>Tạo <code>GhiChu.txt</code> rồi đổi tên</td><td>Đổi thành <code>GhiChuQuanTrong.txt</code></td><td>Ảnh 4–5/16</td></tr>
+            <tr><td>7–8</td><td>Tạo thư mục con <code>TaiLieu</code> &amp; Copy &amp; Paste</td><td>Tệp tồn tại ở cả hai cửa sổ (split view)</td><td>Ảnh 6–7/16</td></tr>
+            <tr><td>9</td><td>Tạo <code>DiChuyen.txt</code> rồi Cut &amp; Paste sang <code>TaiLieu</code></td><td>Bản gốc rời khỏi thư mục cha</td><td>Ảnh 8–9/16</td></tr>
+            <tr><td>10</td><td>Xóa thường <code>GhiChuQuanTrong.txt</code> trong <code>TaiLieu</code></td><td>Tệp nằm an toàn trong Trash</td><td>Ảnh 10/16</td></tr>
+            <tr><td>11</td><td><code>Shift+Delete</code> tệp <code>DiChuyen.txt</code></td><td>Xác nhận hộp thoại → xóa vĩnh viễn</td><td>Ảnh 11–13/16</td></tr>
+            <tr><td>12</td><td>Mở Trash → <em>Restore to Former Location</em></td><td>Tệp quay đúng về <code>TaiLieu</code></td><td>Ảnh 14–16/16</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- § 3 ẢNH MINH CHỨNG TIÊU BIỂU -->
+    <section class="block">
+      <p class="kicker">§ 03 / Ảnh minh chứng tiêu biểu (bấm để phóng to)</p>
+      <div class="gallery">
+        <figure class="shot" data-lightbox data-full="../assets/img/thumbs/bai01-p2-02.png" data-caption="Ảnh 2/16 — Tạo thư mục ThucHanh_NguyenVanHung trong Documents">
+          <img src="../assets/img/thumbs/bai01-p2-02.png" alt="Tạo thư mục ThucHanh_NguyenVanHung">
+          <figcaption>Ảnh 2/16: Tạo thư mục gốc</figcaption>
+        </figure>
+        <figure class="shot" data-lightbox data-full="../assets/img/thumbs/bai01-p7-07.png" data-caption="Ảnh 7/16 — Copy & Paste chế độ split view trên Dolphin">
+          <img src="../assets/img/thumbs/bai01-p7-07.png" alt="Copy và Paste trên Dolphin">
+          <figcaption>Ảnh 7/16: Copy &amp; Paste (còn bản gốc)</figcaption>
+        </figure>
+        <figure class="shot" data-lightbox data-full="../assets/img/thumbs/bai01-p12-12.png" data-caption="Ảnh 12/16 — Hộp thoại cảnh báo xóa vĩnh viễn Shift+Delete">
+          <img src="../assets/img/thumbs/bai01-p12-12.png" alt="Cảnh báo xóa vĩnh viễn">
+          <figcaption>Ảnh 12/16: Cảnh báo Shift+Delete</figcaption>
+        </figure>
+        <figure class="shot" data-lightbox data-full="../assets/img/thumbs/bai01-p16-16.png" data-caption="Ảnh 16/16 — Tệp đã được khôi phục từ Trash về lại TaiLieu">
+          <img src="../assets/img/thumbs/bai01-p16-16.png" alt="Khôi phục tệp thành công">
+          <figcaption>Ảnh 16/16: Khôi phục thành công</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- § 4 ĐÍNH KÈM FULL -->
+    <section class="block" id="ban-day-du">
+      <p class="kicker">§ 04 / Bản đầy đủ đính kèm</p>
+      <div class="attachment-box">
+        <div class="attachment-row">
+          <div class="attachment-info">
+            <h3>26000194_bai01_thao-tac-tep-tin.pdf</h3>
+            <p>Trọn bộ 16 ảnh chụp màn hình từng bước thực hành trên Arch Linux (5.3 MB).</p>
+          </div>
+          <div class="ctas">
+            <button class="btn btn-ghost btn-sm" type="button" data-pdf-toggle="pdf-bai1" aria-expanded="false">Xem trực tiếp PDF tại đây</button>
+            <a class="btn btn-primary btn-sm" href="../assets/docs/26000194_bai01_thao-tac-tep-tin.pdf" target="_blank" rel="noopener">Mở tab mới ↗</a>
+            <a class="btn btn-accent btn-sm" href="../assets/docs/26000194_bai01_thao-tac-tep-tin.pdf" download>Tải PDF ↓</a>
+          </div>
+        </div>
+        <div class="pdf-embed-wrap" id="pdf-bai1">
+          <iframe class="pdf-frame" title="Xem PDF Bài 1" data-src="../assets/docs/26000194_bai01_thao-tac-tep-tin.pdf"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <div class="pager">
+      <a class="btn btn-ghost btn-sm" href="index.html">← Tất cả 6 bài</a>
+      <span class="mono pager-mid" style="font-size:0.8rem;color:var(--muted);">01 / 06</span>
+      <a class="btn btn-primary btn-sm pager-next" href="bai-02-hoc-thuat.html">Bài 02: Học thuật →</a>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div><p><strong>Nguyễn Văn Hưng</strong> · MSSV: 26000194 · K71A3 KHMT&amp;TT</p></div>
+      <div><p><a href="index.html">Dự án</a> · <a href="../tong-ket.html">Tổng kết</a> · <a href="../lien-he.html">Liên hệ</a></p></div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+    <button class="lightbox-close" type="button" data-lightbox-close>Đóng [Esc]</button>
+    <div class="lightbox-inner"><img src="" alt=""><div class="lightbox-caption"></div></div>
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

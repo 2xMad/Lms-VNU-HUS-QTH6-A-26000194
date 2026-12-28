@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 3: Viết Prompt hiệu quả — Nguyễn Văn Hưng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/print.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Chuyển đến nội dung chính</a>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../index.html"><span class="brand-mark">NH</span><span>Nguyễn Văn Hưng</span></a>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <div class="nav-group">
+        <nav class="nav" id="site-nav" data-nav aria-label="Điều hướng chính">
+          <ul>
+            <li><a href="../index.html">Giới thiệu</a></li>
+            <li><a href="index.html" aria-current="page">Dự án (6)</a></li>
+            <li><a href="../tong-ket.html">Tổng kết</a></li>
+            <li><a href="../lien-he.html">Liên hệ</a></li>
+          </ul>
+        </nav>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false">☾ Xanh đêm</button>
+        <button class="icon-btn" type="button" data-print>Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="page-head">
+      <div class="breadcrumb">
+        <a href="../index.html">Trang chủ</a><span>/</span>
+        <a href="index.html">Dự án</a><span>/</span>
+        <span>Bài 03</span>
+      </div>
+      <div style="display:flex;gap:0.45rem;flex-wrap:wrap;margin-bottom:0.65rem;">
+        <span class="idx">BÀI 03</span>
+        <span class="pill">Mục 3.4 · Bài tập 2</span>
+        <span class="pill pill-cobalt">Tổng quan về trí tuệ nhân tạo</span>
+      </div>
+      <h1>Thiết kế &amp; đánh giá <span class="mark-bg">Prompt hiệu quả</span></h1>
+      <p>Thử nghiệm trên ChatGPT qua <strong>3 tác vụ học tập</strong> (CS &amp; Toán đại cương) với <strong>3 cấp độ prompt</strong>: Cơ bản → Cải tiến → Nâng cao (Role + ví dụ mẫu + lập luận theo bước).</p>
+
+      <div class="ctas" style="margin-top:1.15rem;">
+        <a class="btn btn-primary btn-sm" href="../assets/docs/26000194_bai03_thiet-ke-prompt.pdf" target="_blank" rel="noopener">Mở file PDF đầy đủ (23 tr.) ↗</a>
+        <a class="btn btn-ghost btn-sm" href="#ban-day-du">Xuống mục đính kèm ↓</a>
+      </div>
+
+      <dl class="meta-grid">
+        <div class="meta-cell"><dt>Yêu cầu đề bài</dt><dd>So sánh Prompt ban đầu vs cải tiến &amp; đầu ra AI</dd></div>
+        <div class="meta-cell"><dt>Công cụ</dt><dd>ChatGPT (đánh giá định tính theo 5 tiêu chí)</dd></div>
+        <div class="meta-cell"><dt>Quy mô thử nghiệm</dt><dd>3 tác vụ × 3 cấp độ = 9 lượt prompt + ảnh chụp</dd></div>
+        <div class="meta-cell"><dt>Đầu ra nổi bật</dt><dd>7 nguyên tắc viết prompt học thuật</dd></div>
+      </dl>
+
+      <nav class="jump-rail" aria-label="Chuyển thẳng giữa 6 bài">
+        <span class="jump-rail-label">Chọn nhanh:</span>
+        <a class="jump-chip" href="bai-01-tep-tin.html">01</a>
+        <a class="jump-chip" href="bai-02-hoc-thuat.html">02</a>
+        <a class="jump-chip" href="bai-03-prompt.html" aria-current="page">03</a>
+        <a class="jump-chip" href="bai-04-hop-tac.html">04</a>
+        <a class="jump-chip" href="bai-05-infographic.html">05</a>
+        <a class="jump-chip" href="bai-06-ai-trach-nhiem.html">06</a>
+      </nav>
+    </section>
+
+    <!-- § 1 SO SÁNH TƯƠNG TÁC -->
+    <section class="block">
+      <p class="kicker">§ 01 / Bấm tab để so sánh trực tiếp</p>
+      <h2>Tiến hóa Prompt qua 3 tác vụ học tập</h2>
+
+      <div class="tabs" data-tabs style="margin-top:1rem;">
+        <div class="tab-list" role="tablist" aria-label="Chọn tác vụ thử nghiệm">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" aria-controls="task-1">01 · Tóm tắt bài báo</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="task-2">02 · Giải thích Span &amp; Basis</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="task-3">03 · Tạo câu hỏi ôn tập</button>
+        </div>
+
+        <!-- TAB 1 -->
+        <div class="tab-panel is-active" id="task-1" role="tabpanel">
+          <p style="margin-top:0;color:var(--muted);">Tài liệu: <strong>Peng et al. (2023)</strong> — thử nghiệm có đối chứng GitHub Copilot (n = 95, HTTP server JS nhanh hơn 55,8%).</p>
+          <div class="grid-3">
+            <div class="panel-soft">
+              <span class="pill">Mức 1 · Cơ bản</span>
+              <div class="prompt-box">“Tóm tắt bài nghiên cứu Peng et al. (2023) về ảnh hưởng của GitHub Copilot đến năng suất lập trình.”</div>
+              <p style="font-size:0.88rem;margin:0;color:var(--muted);">Nêu được ý chính nhưng dễ thiếu cỡ mẫu, thiết kế và giới hạn nghiên cứu.</p>
+            </div>
+            <div class="panel-soft">
+              <span class="pill pill-cobalt">Mức 2 · Cải tiến</span>
+              <div class="prompt-box">“Tóm tắt trong 120–150 từ. Chia 5 mục: mục tiêu, cách thử nghiệm, mẫu, kết quả chính và hạn chế. Không suy rộng ngoài phạm vi.”</div>
+              <p style="font-size:0.88rem;margin:0;color:var(--muted);">Cân đối hơn, giữ số liệu quan trọng và đúng độ dài mong muốn.</p>
+            </div>
+            <div class="panel-soft">
+              <span class="pill pill-lime">Mức 3 · Nâng cao</span>
+              <div class="prompt-box">“Bạn là trợ lý nghiên cứu phần mềm… Lập bảng 5 cột theo thứ tự dữ kiện → ý nghĩa → điều không thể kết luận. Kèm ví dụ mẫu tránh suy rộng và link arXiv.”</div>
+              <p style="font-size:0.88rem;margin:0;color:var(--muted);">Tách bạch rất tốt kết quả quan sát với kết luận tổng quát.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2 -->
+        <div class="tab-panel" id="task-2" role="tabpanel">
+          <p style="margin-top:0;color:var(--muted);">Chủ đề Toán đại cương: phân biệt <strong>span</strong> (không gian sinh) và <strong>basis</strong> (cơ sở) trong <code>R²</code>.</p>
+          <div class="grid-3">
+            <div class="panel-soft">
+              <span class="pill">Mức 1 · Cơ bản</span>
+              <div class="prompt-box">“Giải thích span và basis trong đại số tuyến tính.”</div>
+              <p style="font-size:0.88rem;margin:0;color:var(--muted);">Nặng định nghĩa rời rạc, dễ mờ ranh giới giữa “sinh ra” và “độc lập”.</p>
+            </div>
+            <div class="panel-soft">
+              <span class="pill pill-cobalt">Mức 2 · Cải tiến</span>
+              <div class="prompt-box">“Giải thích cho sinh viên năm nhất… Trình bày trực giác, định nghĩa, ví dụ trong R², điểm khác biệt và 1 lỗi thường gặp.”</div>
+              <p style="font-size:0.88rem;margin:0;color:var(--muted);">Cấu trúc rõ ràng, dễ theo dõi từng bước tính.</p>
+            </div>
+            <div class="panel-soft">
+              <span class="pill pill-lime">Mức 3 · Nâng cao</span>
+              <div class="prompt-box">“Bạn là giảng viên đại số tuyến tính… Dùng <code>{(1,0),(0,1)}</code> và phản ví dụ <code>{(1,0),(0,1),(1,1)}</code>; kiểm tra theo bước + 1 câu tự kiểm tra chưa hiện đáp án.”</div>
+              <p style="font-size:0.88rem;margin:0;color:var(--muted);">Phản ví dụ + mẫu giải giúp hiểu sâu bản chất độc lập tuyến tính.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3 -->
+        <div class="tab-panel" id="task-3" role="tabpanel">
+          <p style="margin-top:0;color:var(--muted);">Chủ đề: không gian vector, tổ hợp tuyến tính, span, độc lập tuyến tính, basis và dimension.</p>
+          <div class="grid-3">
+            <div class="panel-soft">
+              <span class="pill">Mức 1 · Cơ bản</span>
+              <div class="prompt-box">“Tạo câu hỏi ôn tập về span và basis trong đại số tuyến tính.”</div>
+              <p style="font-size:0.88rem;margin:0;color:var(--muted);">Câu hỏi chung chung, độ khó lệch và thiếu đáp án.</p>
+            </div>
+            <div class="panel-soft">
+              <span class="pill pill-cobalt">Mức 2 · Cải tiến</span>
+              <div class="prompt-box">“Tạo 8 câu chia 3 mức (nhận biết, vận dụng, giải thích), không trùng lặp, có đáp án ngắn ở cuối.”</div>
+              <p style="font-size:0.88rem;margin:0;color:var(--muted);">Phân loại rõ mức độ, thuận tiện ôn tập nhanh.</p>
+            </div>
+            <div class="panel-soft">
+              <span class="pill pill-lime">Mức 3 · Nâng cao</span>
+              <div class="prompt-box">“Bạn là trợ giảng… Soạn 9 câu (3 nhận biết, 4 tính toán, 2 chứng minh), mỗi câu ghi mục tiêu + độ khó; đáp án tách riêng ở cuối và tự kiểm tra tính nhất quán.”</div>
+              <p style="font-size:0.88rem;margin:0;color:var(--muted);">Đề cân đối dùng học ngay được — vẫn cần tự giải lại đáp số.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- § 2 7 NGUYÊN TẮC -->
+    <section class="block">
+      <p class="kicker">§ 02 / Đúc kết cốt lõi</p>
+      <h2>7 nguyên tắc viết prompt rút ra từ thực nghiệm</h2>
+      <div class="rule-grid" style="margin-top:1rem;">
+        <div class="rule-card"><div class="rule-no">RULE 01</div><p>Nêu rõ việc cần AI làm và mục tiêu sử dụng kết quả.</p></div>
+        <div class="rule-card"><div class="rule-no">RULE 02</div><p>Cung cấp bối cảnh và trình độ người học; tránh hỏi quá chung.</p></div>
+        <div class="rule-card"><div class="rule-no">RULE 03</div><p>Chỉ định phạm vi, độ dài, ngôn ngữ và định dạng đầu ra.</p></div>
+        <div class="rule-card"><div class="rule-no">RULE 04</div><p>Với bài học thuật: cấp nguồn gốc, cấm tự thêm dữ kiện ngoài nguồn.</p></div>
+        <div class="rule-card"><div class="rule-no">RULE 05</div><p>Với khái niệm khó: yêu cầu định nghĩa, ví dụ, phản ví dụ &amp; câu tự kiểm.</p></div>
+        <div class="rule-card"><div class="rule-no">RULE 06</div><p>Với bộ câu hỏi: ghi số lượng, độ khó, mục tiêu và tách riêng đáp án.</p></div>
+        <div class="rule-card"><div class="rule-no">RULE 07</div><p>Luôn kiểm tra lại dữ kiện, phép tính — prompt hay không thay thế xác minh.</p></div>
+      </div>
+    </section>
+
+    <!-- § 3 FULL PDF -->
+    <section class="block" id="ban-day-du">
+      <p class="kicker">§ 03 / Bản đầy đủ đính kèm</p>
+      <div class="attachment-box">
+        <div class="attachment-row">
+          <div class="attachment-info">
+            <h3>26000194_bai03_thiet-ke-prompt.pdf</h3>
+            <p>Đầy đủ 9 câu prompt nguyên văn, bảng đánh giá chi tiết và 22 ảnh chụp minh chứng ChatGPT (23 trang).</p>
+          </div>
+          <div class="ctas">
+            <button class="btn btn-ghost btn-sm" type="button" data-pdf-toggle="pdf-bai3" aria-expanded="false">Xem trực tiếp PDF tại đây</button>
+            <a class="btn btn-primary btn-sm" href="../assets/docs/26000194_bai03_thiet-ke-prompt.pdf" target="_blank" rel="noopener">Mở tab mới ↗</a>
+            <a class="btn btn-accent btn-sm" href="../assets/docs/26000194_bai03_thiet-ke-prompt.pdf" download>Tải PDF ↓</a>
+          </div>
+        </div>
+        <div class="pdf-embed-wrap" id="pdf-bai3">
+          <iframe class="pdf-frame" title="Xem PDF Bài 3" data-src="../assets/docs/26000194_bai03_thiet-ke-prompt.pdf"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <div class="pager">
+      <a class="btn btn-ghost btn-sm" href="bai-02-hoc-thuat.html">← Bài 02: Học thuật</a>
+      <span class="mono pager-mid" style="font-size:0.8rem;color:var(--muted);">03 / 06</span>
+      <a class="btn btn-primary btn-sm pager-next" href="bai-04-hop-tac.html">Bài 04: Hợp tác →</a>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div><p><strong>Nguyễn Văn Hưng</strong> · MSSV: 26000194 · K71A3 KHMT&amp;TT</p></div>
+      <div><p><a href="index.html">Dự án</a> · <a href="../tong-ket.html">Tổng kết</a> · <a href="../lien-he.html">Liên hệ</a></p></div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

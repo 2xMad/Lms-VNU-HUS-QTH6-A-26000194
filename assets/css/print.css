@@ -1,0 +1,75 @@
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+
+  html, body {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #111827 !important;
+    font-size: 10.5pt;
+    line-height: 1.5;
+  }
+
+  .topbar,
+  .filter-bar,
+  .jump-rail,
+  .pager,
+  .pdf-embed-wrap,
+  .lightbox,
+  .icon-btn,
+  .btn-print-hide,
+  .menu-toggle,
+  .skip-link {
+    display: none !important;
+  }
+
+  .wrap {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .panel,
+  .panel-soft,
+  .panel-lime,
+  .pcard,
+  .stat,
+  .rule-card,
+  .meta-cell,
+  .blueprint-frame,
+  .terminal,
+  .tabs,
+  .kanban-col,
+  .table-wrap,
+  .shot,
+  .contact-item {
+    box-shadow: none !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .hero {
+    padding: 1rem 0 !important;
+    grid-template-columns: 1fr 150px !important;
+  }
+
+  .block {
+    padding: 1.15rem 0 !important;
+  }
+
+  .foot {
+    margin-top: 1.5rem !important;
+    background: #fff !important;
+  }
+
+  a {
+    color: #111827 !important;
+    text-decoration: underline;
+  }
+
+  .tab-panel {
+    display: block !important;
+    border-top: 1px solid #cbd5e1;
+  }
+}

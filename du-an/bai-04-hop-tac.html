@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 4: Hợp tác trực tuyến — Nguyễn Văn Hưng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/print.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Chuyển đến nội dung chính</a>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../index.html"><span class="brand-mark">NH</span><span>Nguyễn Văn Hưng</span></a>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <div class="nav-group">
+        <nav class="nav" id="site-nav" data-nav aria-label="Điều hướng chính">
+          <ul>
+            <li><a href="../index.html">Giới thiệu</a></li>
+            <li><a href="index.html" aria-current="page">Dự án (6)</a></li>
+            <li><a href="../tong-ket.html">Tổng kết</a></li>
+            <li><a href="../lien-he.html">Liên hệ</a></li>
+          </ul>
+        </nav>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false">☾ Xanh đêm</button>
+        <button class="icon-btn" type="button" data-print>Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="page-head">
+      <div class="breadcrumb">
+        <a href="../index.html">Trang chủ</a><span>/</span>
+        <a href="index.html">Dự án</a><span>/</span>
+        <span>Bài 04</span>
+      </div>
+      <div style="display:flex;gap:0.45rem;flex-wrap:wrap;margin-bottom:0.65rem;">
+        <span class="idx">BÀI 04</span>
+        <span class="pill">Mục 4.4 · Bài tập 3</span>
+        <span class="pill pill-cobalt">Giao tiếp &amp; hợp tác số</span>
+      </div>
+      <h1>Công cụ hợp tác &amp; <span class="mark-bg">Java Beginner Lab</span></h1>
+      <p>Ứng dụng bộ 4 công cụ trực tuyến (<strong>Trello, Google Docs, Google Drive, Discord</strong>) để quản lý tiến độ, soạn tài liệu nhập môn Java và phát triển ứng dụng console 4 chức năng.</p>
+
+      <div class="ctas" style="margin-top:1.15rem;">
+        <a class="btn btn-primary btn-sm" href="../assets/docs/26000194_bai04_hop-tac-truc-tuyen.pdf" target="_blank" rel="noopener">Mở file PDF đầy đủ (10 tr.) ↗</a>
+        <a class="btn btn-accent btn-sm" href="https://drive.google.com/drive/folders/1gk_lOy8upOTplIgHfV4lBy5D7DLU9w1A?usp=sharing" target="_blank" rel="noopener">Thư mục Google Drive ↗</a>
+        <a class="btn btn-ghost btn-sm" href="#ban-day-du">Đính kèm ↓</a>
+      </div>
+
+      <dl class="meta-grid">
+        <div class="meta-cell"><dt>Yêu cầu đề bài</dt><dd>Minh chứng công cụ quản lý dự án &amp; phối hợp</dd></div>
+        <div class="meta-cell"><dt>Bộ công cụ</dt><dd>Trello · Google Docs · Drive · Discord</dd></div>
+        <div class="meta-cell"><dt>Sản phẩm kỹ thuật</dt><dd>Tài liệu 8 phần + Java Beginner Lab (JDK 17+/21)</dd></div>
+        <div class="meta-cell"><dt>Quy tắc tên tệp</dt><dd><code>20261115_Java_Basics_v01</code></dd></div>
+      </dl>
+
+      <nav class="jump-rail" aria-label="Chuyển thẳng giữa 6 bài">
+        <span class="jump-rail-label">Chọn nhanh:</span>
+        <a class="jump-chip" href="bai-01-tep-tin.html">01</a>
+        <a class="jump-chip" href="bai-02-hoc-thuat.html">02</a>
+        <a class="jump-chip" href="bai-03-prompt.html">03</a>
+        <a class="jump-chip" href="bai-04-hop-tac.html" aria-current="page">04</a>
+        <a class="jump-chip" href="bai-05-infographic.html">05</a>
+        <a class="jump-chip" href="bai-06-ai-trach-nhiem.html">06</a>
+      </nav>
+    </section>
+
+    <!-- § 1 LUỒNG TRELLO -->
+    <section class="block">
+      <p class="kicker">§ 01 / Quy trình quản lý công việc (Board: Java Beginner Guide)</p>
+      <div class="kanban">
+        <div class="kanban-col">
+          <h4><span>To Do</span><span>Khởi tạo</span></h4>
+          <div class="kanban-card">Chốt phạm vi &amp; Project brief</div>
+          <div class="kanban-card">Lập cây thư mục Drive tách bản nháp / bản cuối</div>
+          <div class="kanban-card">Mỗi thẻ ghi rõ đầu ra, điều kiện hoàn thành &amp; hạn</div>
+        </div>
+        <div class="kanban-col">
+          <h4><span>Doing</span><span>Triển khai</span></h4>
+          <div class="kanban-card">Soạn 8 phần tài liệu Java trên Google Docs (bật lịch sử &amp; comment)</div>
+          <div class="kanban-card">Lập trình <code>Main.java</code> + 4 ví dụ độc lập trong <code>04_Source_Code</code></div>
+          <div class="kanban-card">Trao đổi lỗi có cấu trúc qua kênh Discord</div>
+        </div>
+        <div class="kanban-col">
+          <h4><span>Done</span><span>Bàn giao</span></h4>
+          <div class="kanban-card">Chạy kiểm thử 5 ca (máy tính, chia 0, nguyên tố, cửu chương, điểm)</div>
+          <div class="kanban-card">Đóng gói README, DOCX/PDF và lưu minh chứng thật</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- § 2 KIỂM THỬ ỨNG DỤNG -->
+    <section class="block">
+      <p class="kicker">§ 02 / Ý chính kỹ thuật &amp; Bảng kiểm thử Java 21</p>
+      <div class="table-wrap">
+        <table class="bp-table">
+          <thead>
+            <tr><th>Ca kiểm thử</th><th>Dữ liệu nhập</th><th>Kết quả mong đợi / Đã chạy</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Máy tính cơ bản</strong></td><td><code>12, 3, *</code></td><td>In ra <code>36.0000</code></td></tr>
+            <tr><td><strong>Chia cho 0</strong></td><td><code>5, 0, /</code></td><td>Báo không thể chia cho 0; chương trình tiếp tục chạy</td></tr>
+            <tr><td><strong>Phân tích số nguyên</strong></td><td><code>17</code></td><td>Báo số dương, số lẻ và số nguyên tố</td></tr>
+            <tr><td><strong>Bảng cửu chương</strong></td><td><code>7</code></td><td>Dòng cuối <code>7 x 10 = 70</code></td></tr>
+            <tr><td><strong>Thống kê điểm</strong></td><td><code>3 môn: 8, 7, 9</code></td><td>TB <code>8.00</code> · nhỏ nhất <code>7.00</code> · cao nhất <code>9.00</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="panel-soft" style="margin-top:1rem;">
+        <p style="margin:0;">
+          <strong>Lưu ý trung thực &amp; giới hạn:</strong> Báo cáo ghi rõ giới hạn ứng dụng (chưa lưu file CSV, chưa có GUI/CSDL) và nguyên tắc báo lỗi chuẩn
+          (thao tác → input → lỗi nguyên văn → kết quả mong đợi), đồng thời không dựng giả hội thoại cộng tác chưa diễn ra.
+        </p>
+      </div>
+    </section>
+
+    <!-- § 3 MINH CHỨNG -->
+    <section class="block">
+      <p class="kicker">§ 03 / Ảnh minh chứng tiêu biểu (bấm để phóng to)</p>
+      <div class="gallery">
+        <figure class="shot" data-lightbox data-full="../assets/img/thumbs/bai04-trello-05.png" data-caption="Tài liệu hướng dẫn Java căn bản cho sinh viên năm nhất">
+          <img src="../assets/img/thumbs/bai04-trello-05.png" alt="Tài liệu Java căn bản">
+          <figcaption>Tài liệu Java căn bản (dàn ý 8 phần)</figcaption>
+        </figure>
+        <figure class="shot" data-lightbox data-full="../assets/img/thumbs/bai04-ev-06.png" data-caption="Soạn thảo và ghi chú bình luận trên Google Docs">
+          <img src="../assets/img/thumbs/bai04-ev-06.png" alt="Google Docs có bình luận">
+          <figcaption>Google Docs: bình luận &amp; lịch sử phiên bản</figcaption>
+        </figure>
+        <figure class="shot" data-lightbox data-full="../assets/img/thumbs/bai04-ev-08.png" data-caption="Chia sẻ liên kết dự án trên kênh Discord #chung">
+          <img src="../assets/img/thumbs/bai04-ev-08.png" alt="Kênh Discord dự án">
+          <figcaption>Discord: trao đổi &amp; chia sẻ link Drive</figcaption>
+        </figure>
+        <figure class="shot" data-lightbox data-full="../assets/img/thumbs/bai04-run-09.png" data-caption="Mã nguồn Main.java và kết quả chạy Java Beginner Lab">
+          <img src="../assets/img/thumbs/bai04-run-09.png" alt="Chạy ứng dụng Java Beginner Lab">
+          <figcaption>Chạy thử ứng dụng Java Beginner Lab</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- § 4 FULL PDF -->
+    <section class="block" id="ban-day-du">
+      <p class="kicker">§ 04 / Bản đầy đủ đính kèm</p>
+      <div class="attachment-box">
+        <div class="attachment-row">
+          <div class="attachment-info">
+            <h3>26000194_bai04_hop-tac-truc-tuyen.pdf</h3>
+            <p>Báo cáo đầy đủ 10 trang kèm toàn bộ bảng kế hoạch, xử lý lỗi và ảnh minh chứng thao tác.</p>
+          </div>
+          <div class="ctas">
+            <button class="btn btn-ghost btn-sm" type="button" data-pdf-toggle="pdf-bai4" aria-expanded="false">Xem trực tiếp PDF tại đây</button>
+            <a class="btn btn-primary btn-sm" href="../assets/docs/26000194_bai04_hop-tac-truc-tuyen.pdf" target="_blank" rel="noopener">Mở tab mới ↗</a>
+            <a class="btn btn-accent btn-sm" href="../assets/docs/26000194_bai04_hop-tac-truc-tuyen.pdf" download>Tải PDF ↓</a>
+          </div>
+        </div>
+        <div class="pdf-embed-wrap" id="pdf-bai4">
+          <iframe class="pdf-frame" title="Xem PDF Bài 4" data-src="../assets/docs/26000194_bai04_hop-tac-truc-tuyen.pdf"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <div class="pager">
+      <a class="btn btn-ghost btn-sm" href="bai-03-prompt.html">← Bài 03: Prompt</a>
+      <span class="mono pager-mid" style="font-size:0.8rem;color:var(--muted);">04 / 06</span>
+      <a class="btn btn-primary btn-sm pager-next" href="bai-05-infographic.html">Bài 05: Infographic →</a>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div><p><strong>Nguyễn Văn Hưng</strong> · MSSV: 26000194 · K71A3 KHMT&amp;TT</p></div>
+      <div><p><a href="index.html">Dự án</a> · <a href="../tong-ket.html">Tổng kết</a> · <a href="../lien-he.html">Liên hệ</a></p></div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+    <button class="lightbox-close" type="button" data-lightbox-close>Đóng [Esc]</button>
+    <div class="lightbox-inner"><img src="" alt=""><div class="lightbox-caption"></div></div>
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

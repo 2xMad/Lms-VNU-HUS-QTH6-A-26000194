@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 6: AI có trách nhiệm — Nguyễn Văn Hưng</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/print.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Chuyển đến nội dung chính</a>
+
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="../index.html"><span class="brand-mark">NH</span><span>Nguyễn Văn Hưng</span></a>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <div class="nav-group">
+        <nav class="nav" id="site-nav" data-nav aria-label="Điều hướng chính">
+          <ul>
+            <li><a href="../index.html">Giới thiệu</a></li>
+            <li><a href="index.html" aria-current="page">Dự án (6)</a></li>
+            <li><a href="../tong-ket.html">Tổng kết</a></li>
+            <li><a href="../lien-he.html">Liên hệ</a></li>
+          </ul>
+        </nav>
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false">☾ Xanh đêm</button>
+        <button class="icon-btn" type="button" data-print>Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="page-head">
+      <div class="breadcrumb">
+        <a href="../index.html">Trang chủ</a><span>/</span>
+        <a href="index.html">Dự án</a><span>/</span>
+        <span>Bài 06</span>
+      </div>
+      <div style="display:flex;gap:0.45rem;flex-wrap:wrap;margin-bottom:0.65rem;">
+        <span class="idx">BÀI 06</span>
+        <span class="pill">Mục 6.4 · Bài tập 4</span>
+        <span class="pill pill-lime">An toàn &amp; Liêm chính học thuật</span>
+      </div>
+      <h1>Sử dụng <span class="mark-bg">AI có trách nhiệm</span></h1>
+      <p>Fieldbook <em>“Human + Machine”</em>: đối chiếu chính sách HUS/ĐHQGHN, ghi lại dấu vết dùng AI trên bài toán <strong>OOP/DSA</strong>, <strong>3 lần tự bắt lỗi AI</strong> từ tài liệu gốc và chốt <strong>7 nguyên tắc cá nhân</strong>.</p>
+
+      <div class="ctas" style="margin-top:1.15rem;">
+        <a class="btn btn-primary btn-sm" href="../assets/docs/26000194_bai06_ai-co-trach-nhiem.pdf" target="_blank" rel="noopener">Mở Fieldbook PDF (8 tr.) ↗</a>
+        <a class="btn btn-ghost btn-sm" href="#ban-day-du">Đính kèm ↓</a>
+      </div>
+
+      <dl class="meta-grid">
+        <div class="meta-cell"><dt>Yêu cầu đề bài</dt><dd>Bộ nguyên tắc cá nhân dựa trên nghiên cứu thực tế</dd></div>
+        <div class="meta-cell"><dt>Nguồn chính sách</dt><dd>HUS/ĐHQGHN 2017 · HUS 2025 · ULIS 2023</dd></div>
+        <div class="meta-cell"><dt>Nhiệm vụ thí nghiệm</dt><dd>Thiết kế lớp <code>Student</code> &amp; chọn <code>List</code></dd></div>
+        <div class="meta-cell"><dt>Ngày thực hiện</dt><dd>13/12/2026</dd></div>
+      </dl>
+
+      <nav class="jump-rail" aria-label="Chuyển thẳng giữa 6 bài">
+        <span class="jump-rail-label">Chọn nhanh:</span>
+        <a class="jump-chip" href="bai-01-tep-tin.html">01</a>
+        <a class="jump-chip" href="bai-02-hoc-thuat.html">02</a>
+        <a class="jump-chip" href="bai-03-prompt.html">03</a>
+        <a class="jump-chip" href="bai-04-hop-tac.html">04</a>
+        <a class="jump-chip" href="bai-05-infographic.html">05</a>
+        <a class="jump-chip" href="bai-06-ai-trach-nhiem.html" aria-current="page">06</a>
+      </nav>
+    </section>
+
+    <!-- § 1 3 LẦN BẮT LỖI AI -->
+    <section class="block">
+      <p class="kicker">§ 01 / Điểm ăn tiền nhất — Dấu vết tự bắt lỗi AI</p>
+      <h2>3 nhận định của AI đã bị sửa sau khi đối chiếu sách gốc</h2>
+      <div class="table-wrap" style="margin-top:0.85rem;">
+        <table class="bp-table">
+          <thead>
+            <tr><th>AI đã nói</th><th>Đối chiếu tài liệu gốc</th><th>Mình đã sửa lại</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>“Thêm cuối <code>LinkedList</code> luôn có độ phức tạp <code>O(1)</code>.”</td>
+              <td><em>Fundamental Data Structures</em>, tr. 12–13: hàm <code>insertAtEnd()</code> phải duyệt đến node cuối → bảng ghi <code>O(n)</code>.</td>
+              <td>Chỉ là <code>O(1)</code> khi đã giữ sẵn reference tới node cuối; nếu phải traversal là <code>O(n)</code>.</td>
+            </tr>
+            <tr>
+              <td>“<code>ListIterator.add/remove()</code> được xem là <code>O(1)</code>.”</td>
+              <td><em>Java Collections Framework</em>, tr. 57–58 chỉ mô tả chức năng, không nêu Big-O.</td>
+              <td>Loại bỏ khẳng định này khỏi nhóm “sự thật trích từ PDF”.</td>
+            </tr>
+            <tr>
+              <td>“Chèn/xóa giữa <code>ArrayList</code> là <code>O(n)</code>.”</td>
+              <td><em>Collections</em>, tr. 64 chỉ ghi chậm hơn; <code>O(n)</code> là suy luận từ việc dịch mảng (<em>DSA</em>, tr. 29–30).</td>
+              <td>Phân tách rõ điều tài liệu nói trực tiếp với điều suy luận có cơ sở.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- § 2 7 NGUYÊN TẮC CÁ NHÂN -->
+    <section class="block">
+      <p class="kicker">§ 02 / Bộ nguyên tắc cá nhân (7 quy tắc)</p>
+      <div class="rule-grid">
+        <div class="rule-card"><div class="rule-no">P01</div><p>Tự suy nghĩ và thử trước khi hỏi AI.</p></div>
+        <div class="rule-card"><div class="rule-no">P02</div><p>Dùng AI để giải thích / phản biện, không giao AI quyết định thay.</p></div>
+        <div class="rule-card"><div class="rule-no">P03</div><p>Kiểm chứng dữ kiện, code và nguồn trước khi sử dụng.</p></div>
+        <div class="rule-card"><div class="rule-no">P04</div><p>Trích dẫn tài liệu gốc; công khai phạm vi AI hỗ trợ.</p></div>
+        <div class="rule-card"><div class="rule-no">P05</div><p>Không tải dữ liệu cá nhân hoặc tài liệu chưa được phép lên AI.</p></div>
+        <div class="rule-card"><div class="rule-no">P06</div><p>Không nộp nội dung mình không thể giải thích hoặc tái tạo.</p></div>
+        <div class="rule-card"><div class="rule-no">P07</div><p>Tuân thủ yêu cầu cụ thể của giảng viên và học phần.</p></div>
+      </div>
+
+      <div class="panel-lime" style="margin-top:1.15rem;">
+        <p class="mono" style="margin:0 0 0.25rem;font-size:0.76rem;font-weight:800;">NGUYÊN TẮC CỐT LÕI VỚI MÌNH</p>
+        <p style="margin:0;font-weight:700;font-size:1.05rem;">
+          “Không nộp code hoặc kết luận mà tôi không thể giải thích, kiểm chứng và tự tái tạo.
+          AI giúp rút ngắn bước tìm hiểu, nhưng không thể thay tôi hiểu bản chất.”
+        </p>
+      </div>
+    </section>
+
+    <!-- § 3 GALLERY TRANG FIELDBOOK -->
+    <section class="block">
+      <p class="kicker">§ 03 / Trích trang từ Fieldbook (bấm để phóng to)</p>
+      <div class="gallery">
+        <figure class="shot" data-lightbox data-full="../assets/img/thumbs/bai06-p1-1.png" data-caption="Trang 01 — Chính sách HUS/ĐHQGHN và đối chiếu phạm vi">
+          <img src="../assets/img/thumbs/bai06-p1-1.png" alt="Trang chính sách Bài 6">
+          <figcaption>Trang 01: Chính sách &amp; phạm vi áp dụng</figcaption>
+        </figure>
+        <figure class="shot" data-lightbox data-full="../assets/img/thumbs/bai06-p8-8.png" data-caption="Phụ lục A3 — Tự kiểm toán AI và bảng sửa lỗi đối chiếu PDF">
+          <img src="../assets/img/thumbs/bai06-p8-8.png" alt="Bảng kiểm chứng và sửa lỗi AI">
+          <figcaption>Phụ lục A3: Kiểm chứng &amp; chỉnh sửa đầu ra AI</figcaption>
+        </figure>
+        <figure class="shot" data-lightbox data-full="../assets/img/thumbs/bai06-p5-5.png" data-caption="Trang 05 — Infographic: AI là trợ lý, không là người làm bài">
+          <img src="../assets/img/thumbs/bai06-p5-5.png" alt="Infographic AI là trợ lý">
+          <figcaption>Trang 05: Infographic &amp; tuyên bố sử dụng AI</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- § 4 FULL PDF -->
+    <section class="block" id="ban-day-du">
+      <p class="kicker">§ 04 / Bản đầy đủ đính kèm</p>
+      <div class="attachment-box">
+        <div class="attachment-row">
+          <div class="attachment-info">
+            <h3>26000194_bai06_ai-co-trach-nhiem.pdf</h3>
+            <p>Trọn bộ Fieldbook 8 trang gồm đối chiếu chính sách, log prompt, bảng tự kiểm toán, phân tích 3 vấn đề đạo đức &amp; infographic.</p>
+          </div>
+          <div class="ctas">
+            <button class="btn btn-ghost btn-sm" type="button" data-pdf-toggle="pdf-bai6" aria-expanded="false">Xem trực tiếp PDF tại đây</button>
+            <a class="btn btn-primary btn-sm" href="../assets/docs/26000194_bai06_ai-co-trach-nhiem.pdf" target="_blank" rel="noopener">Mở tab mới ↗</a>
+            <a class="btn btn-accent btn-sm" href="../assets/docs/26000194_bai06_ai-co-trach-nhiem.pdf" download>Tải PDF ↓</a>
+          </div>
+        </div>
+        <div class="pdf-embed-wrap" id="pdf-bai6">
+          <iframe class="pdf-frame" title="Xem PDF Bài 6" data-src="../assets/docs/26000194_bai06_ai-co-trach-nhiem.pdf"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <div class="pager">
+      <a class="btn btn-ghost btn-sm" href="bai-05-infographic.html">← Bài 05: Infographic</a>
+      <span class="mono pager-mid" style="font-size:0.8rem;color:var(--muted);">06 / 06</span>
+      <a class="btn btn-accent btn-sm pager-next" href="../tong-ket.html">Trang Tổng kết &amp; Tâm đắc →</a>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div><p><strong>Nguyễn Văn Hưng</strong> · MSSV: 26000194 · K71A3 KHMT&amp;TT</p></div>
+      <div><p><a href="index.html">Dự án</a> · <a href="../tong-ket.html">Tổng kết</a> · <a href="../lien-he.html">Liên hệ</a></p></div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+    <button class="lightbox-close" type="button" data-lightbox-close>Đóng [Esc]</button>
+    <div class="lightbox-inner"><img src="" alt=""><div class="lightbox-caption"></div></div>
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
