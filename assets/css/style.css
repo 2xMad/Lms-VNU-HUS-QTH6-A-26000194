@@ -147,16 +147,15 @@ code, .mono {
 }
 
 .brand-mark {
-  display: inline-grid;
-  place-items: center;
-  width: 28px;
-  height: 28px;
-  background: var(--ink);
-  color: var(--mark);
-  font-family: var(--mono);
-  font-size: 0.78rem;
-  font-weight: 700;
-  border-radius: 4px;
+  display: block;
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  padding: 2px;
+  background: #ffffff;
+  border: 1.5px solid var(--ink);
+  border-radius: 6px;
+  flex-shrink: 0;
 }
 
 .nav-group {
